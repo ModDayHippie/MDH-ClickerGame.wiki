@@ -3,6 +3,7 @@ Welcome to the IdleGame wiki!
 The Goal of the game is to kill 1000 bandits
 
 WAYS TO GET BUFFS
+
 Workers- Workers bought add a 3+ to attack
  -adds + 5 to coin income when you work (coins += 5 * workers)
  -worker cost is figured out by a formula (worker_cost += 200 * workers) with 100 being the base cost
